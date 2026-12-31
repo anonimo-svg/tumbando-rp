@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbando RP | Sitio oficial</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro"><img src="logo.png" alt=""></div>
+<div id="progreso"></div>
+<nav>
+  <a href="#inicio" class="marca"><img src="logo.png" alt="Tumbando RP, inicio"></a>
+  <button id="menu" aria-expanded="false">Menú</button>
+  <div id="links"><a href="#identidad">El servidor</a><a href="#facciones">Facciones</a><a href="#test">Test</a><a href="#normas">Normativas</a><a href="#staff">Staff</a><a href="#album">Álbum</a><a href="#comunidad">Comunidad</a><a href="#gracias">Gracias</a><button id="sirena">Sirena</button></div>
+</nav>
+<header id="inicio">
+  <div class="capa"></div><div class="capa"></div>
+  <div class="titulo">
+    <h1><span><i>Tumbando</i></span><span><i>RP</i></span></h1>
+    <div class="bajada"><p>Una ciudad que existe porque su gente decide darle vida.</p>
+    <a class="enlace" href="#identidad">Conocer el servidor</a><a class="enlace" id="discord" target="_blank" hidden>Unirse al Discord</a></div>
+  </div>
+</header>
+<span id="cinta" hidden></span>
+<main>
+<section id="identidad">
+  <div class="foto revela" style="--img:url(fondo2.png)"></div>
+  <div class="nota revela">
+    <h2>Cada jugador escribe una parte.</h2>
+    <p>Tumbando RP es una comunidad de roleplay con facciones organizadas, normas claras y eventos frecuentes. Buscamos escenas que se disfruten de ambos lados.</p>
+    <p class="dato">Somos 420 miembros, con más de 20 texturas de vehículos.</p>
+  </div>
+</section>
+<section id="facciones"><h2 class="revela">Cinco formas de servir</h2><p>Todas cuentan con grupos operativos especiales de alto riesgo.</p><div class="selector"><div id="pestanas"></div><div id="ficha"></div></div></section>
+<section id="test"><h2 class="revela">¿Qué facción sos?</h2><div id="quiz"></div></section>
+<section id="normas"><h2 class="revela">Reglamento</h2><div><p>Conocerlo es parte de jugar bien.</p><button class="enlace" id="ver">Ver las normativas</button>
+  <div id="caja" hidden><input id="buscar" type="search" placeholder="Buscar una norma" aria-label="Buscar una norma"><div id="categorias"></div><ol id="lista"></ol></div></div></section>
+<section id="staff"><h2 class="revela">Reparto</h2><p>Toque un nombre para leer su agradecimiento.</p><div id="equipo"></div></section>
+<section id="album"><h2 class="revela">El álbum</h2><div id="galeria"></div></section>
+<section id="comunidad"><div class="foto" style="--img:url(fondo4.png)"></div><div class="cita revela"><blockquote id="frase"></blockquote><p>Esperamos ciudadanos que respeten las normas, reciban a los nuevos y resuelvan los conflictos con el staff, fuera del rol.</p></div></section>
+<section id="gracias">
+  <h2 class="revela">Gracias</h2>
+  <h3>Davis⚡, owner</h3><p>Por abrir las puertas y sostener el servidor incluso en los días difíciles.</p>
+  <h3>Staff</h3><p>Por el tiempo que dedican para que otros puedan disfrutar.</p>
+  <h3>Ciudadanos</h3><p>Por ser policías, médicos, bomberos, delincuentes o vecinos. Hubo problemas y sanciones, y la comunidad sigue en pie porque decidieron quedarse.</p>
+  <h3>Quienes dejaron huella</h3><p>pinoidex, untiporandom37, yosee, Liam, Joakova14 y augusto140476: a pesar de las sanciones, dieron vida a los roles. Y hubo muchos más que siempre estuvieron.</p>
+</section>
+</main>
+<footer>Tumbando RP, sitio oficial<small>Créditos: Dylan_Dev</small></footer>
+<div id="visor" role="dialog" aria-label="Foto ampliada"><button data-p="-1" aria-label="Anterior">‹</button><img alt="Foto ampliada"><button data-p="1" aria-label="Siguiente">›</button></div>
+<script src="fotos.js"></script><script src="script.js"></script><script src="efectos.js"></script>
+</body>
+</html>
